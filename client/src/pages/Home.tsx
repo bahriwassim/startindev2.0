@@ -10,8 +10,8 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center fade-in">
             <div className="mb-8">
-              <div className="w-24 h-24 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6">
-                <svg viewBox="0 0 24 24" className="w-12 h-12 fill-current">
+              <div className="w-32 h-32 mx-auto bg-white/15 backdrop-blur-sm rounded-3xl flex items-center justify-center mb-6 shadow-2xl border border-white/20">
+                <svg viewBox="0 0 24 24" className="w-16 h-16 fill-current">
                   <path d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0L19.2 12l-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/>
                 </svg>
               </div>
@@ -52,7 +52,7 @@ export default function Home() {
           
           <div className="grid md:grid-cols-3 gap-8">
             {/* Hospitality Card */}
-            <div className="bg-card rounded-2xl overflow-hidden shadow-lg card-hover fade-in stagger-1 border border-border" data-testid="card-hospitality">
+            <div className="bg-card/80 backdrop-blur-sm rounded-3xl overflow-hidden shadow-xl card-hover fade-in stagger-1 border border-border/50" data-testid="card-hospitality">
               <img
                 src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400"
                 alt="Luxury hotel interior with elegant lobby"
@@ -80,7 +80,7 @@ export default function Home() {
             </div>
 
             {/* E-Commerce Card */}
-            <div className="bg-card rounded-2xl overflow-hidden shadow-lg card-hover fade-in stagger-2 border border-border" data-testid="card-ecommerce">
+            <div className="bg-card/80 backdrop-blur-sm rounded-3xl overflow-hidden shadow-xl card-hover fade-in stagger-2 border border-border/50" data-testid="card-ecommerce">
               <img
                 src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400"
                 alt="Modern e-commerce interface with shopping experience"
@@ -104,7 +104,7 @@ export default function Home() {
             </div>
 
             {/* Entertainment Card */}
-            <div className="bg-card rounded-2xl overflow-hidden shadow-lg card-hover fade-in stagger-3 border border-border" data-testid="card-entertainment">
+            <div className="bg-card/80 backdrop-blur-sm rounded-3xl overflow-hidden shadow-xl card-hover fade-in stagger-3 border border-border/50" data-testid="card-entertainment">
               <img
                 src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400"
                 alt="Concert festival with crowd and stage lighting"
