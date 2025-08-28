@@ -195,26 +195,26 @@ export default function ECommerce() {
           </div>
           
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-card rounded-2xl overflow-hidden shadow-lg border border-border" data-testid="portfolio-fashion">
+            <div className="bg-card rounded-2xl overflow-hidden shadow-lg border border-border" data-testid="portfolio-jia">
               <img
-                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
-                alt="Fashion e-commerce website interface"
+                src="https://images.unsplash.com/photo-1560472355-536de3962603?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
+                alt="E-commerce platform with product catalog"
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-lg font-bold text-foreground mb-2">Boutique Mode</h3>
+                <h3 className="text-lg font-bold text-foreground mb-2">Jia Vente</h3>
                 <div className="space-y-2 text-sm">
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Conversion:</span>
-                    <span className="text-primary font-semibold">+245%</span>
+                    <span className="text-primary font-semibold">+280%</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Trafic:</span>
-                    <span className="text-secondary font-semibold">+180%</span>
+                    <span className="text-secondary font-semibold">+210%</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">CA:</span>
-                    <span className="text-accent font-semibold">+320%</span>
+                    <span className="text-accent font-semibold">+350%</span>
                   </div>
                 </div>
               </div>

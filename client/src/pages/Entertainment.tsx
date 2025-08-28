@@ -196,34 +196,34 @@ export default function Entertainment() {
           </div>
           
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-card rounded-2xl overflow-hidden shadow-lg border border-border" data-testid="portfolio-festival">
+            <div className="bg-card rounded-2xl overflow-hidden shadow-lg border border-border" data-testid="portfolio-gipsy">
               <img
-                src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
-                alt="Music festival with crowd and main stage"
+                src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
+                alt="New Year party celebration with elegant atmosphere"
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-lg font-bold text-foreground mb-2">Festival Électro</h3>
-                <p className="text-sm text-muted-foreground mb-4">Plateforme complète + streaming live</p>
+                <h3 className="text-lg font-bold text-foreground mb-2">Gipsy Soirée Nouvel An</h3>
+                <p className="text-sm text-muted-foreground mb-4">Événement festif + billetterie en ligne</p>
                 <div className="flex justify-between text-sm">
                   <span className="text-muted-foreground">Participants:</span>
-                  <span className="text-primary font-semibold">25,000+</span>
+                  <span className="text-primary font-semibold">800+</span>
                 </div>
               </div>
             </div>
 
-            <div className="bg-card rounded-2xl overflow-hidden shadow-lg border border-border" data-testid="portfolio-conference">
+            <div className="bg-card rounded-2xl overflow-hidden shadow-lg border border-border" data-testid="portfolio-garden">
               <img
-                src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
-                alt="Corporate conference with speaker and audience"
+                src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=300"
+                alt="Outdoor garden party with elegant decoration"
                 className="w-full h-48 object-cover"
               />
               <div className="p-6">
-                <h3 className="text-lg font-bold text-foreground mb-2">Conférence Tech</h3>
-                <p className="text-sm text-muted-foreground mb-4">Événement hybride + networking</p>
+                <h3 className="text-lg font-bold text-foreground mb-2">Garden Party</h3>
+                <p className="text-sm text-muted-foreground mb-4">Événement en plein air + gestion invités</p>
                 <div className="flex justify-between text-sm">
                   <span className="text-muted-foreground">Participants:</span>
-                  <span className="text-secondary font-semibold">5,000+</span>
+                  <span className="text-secondary font-semibold">450+</span>
                 </div>
               </div>
             </div>
