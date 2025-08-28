@@ -16,10 +16,10 @@ export default function Home() {
                 </svg>
               </div>
             </div>
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight" data-testid="hero-title">
+            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight text-white drop-shadow-lg" data-testid="hero-title">
               StartInDev Groupe
             </h1>
-            <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed opacity-90" data-testid="hero-subtitle">
+            <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed text-white/95 drop-shadow-md" data-testid="hero-subtitle">
               Des solutions digitales sur mesure pour vos univers
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -27,7 +27,7 @@ export default function Home() {
                 href="https://startindev.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary px-8 py-4 text-lg inline-flex items-center justify-center bg-white text-primary hover:bg-accent"
+                className="bg-white text-primary border-2 border-white rounded-2xl px-8 py-4 text-lg font-bold inline-flex items-center justify-center transition-all duration-300 hover:bg-accent hover:text-white hover:border-accent hover:shadow-2xl hover:-translate-y-1 hover:scale-105"
                 data-testid="hero-cta-button"
               >
                 <Rocket className="mr-2" size={20} />
