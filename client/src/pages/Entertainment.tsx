@@ -1,4 +1,4 @@
-import { Play, Lightbulb, Settings, Heart, Globe, Video, Ticket, CircuitBoard, UserPlus, QrCode, BarChart3, Share, Check } from "lucide-react";
+import { Play, Lightbulb, Settings, Heart, Globe, Video, Ticket, CircuitBoard, UserPlus, QrCode, BarChart3, Share, Check, Users } from "lucide-react";
 
 export default function Entertainment() {
   return (
@@ -17,11 +17,11 @@ export default function Entertainment() {
         
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl fade-in">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight" data-testid="entertainment-hero-title">
-              Le digital au service de vos événements
+            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight text-white drop-shadow-lg" data-testid="entertainment-hero-title">
+              Votre partenaire pour dynamiser vos événements
             </h1>
-            <p className="text-xl md:text-2xl mb-8 leading-relaxed opacity-90" data-testid="entertainment-hero-subtitle">
-              Créez des expériences inoubliables avec nos solutions technologiques innovantes
+            <p className="text-xl md:text-2xl mb-8 leading-relaxed text-white/95 drop-shadow-md" data-testid="entertainment-hero-subtitle">
+              Création, communication et solutions digitales pour valoriser vos projets événementiels
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
@@ -85,56 +85,43 @@ export default function Entertainment() {
             </h2>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-websites">
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-creation">
               <div className="flex items-center mb-4">
-                <Globe className="text-2xl text-primary mr-3" size={28} />
-                <h3 className="text-xl font-bold text-foreground">Sites événementiels</h3>
+                <Lightbulb className="text-2xl text-primary mr-3" size={28} />
+                <h3 className="text-xl font-bold text-foreground">Création d'événements</h3>
               </div>
-              <p className="text-muted-foreground mb-4">Plateformes complètes avec billetterie et programme interactif</p>
+              <p className="text-muted-foreground mb-4">De l'idée à la réalisation, nous créons vos événements sur mesure</p>
               <ul className="text-sm text-muted-foreground space-y-2">
-                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Design sur mesure</li>
-                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Billetterie intégrée</li>
-                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Programme interactif</li>
+                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Conception et organisation sur mesure</li>
+                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Billetterie en ligne intégrée</li>
+                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Production photo et vidéo</li>
               </ul>
             </div>
 
-            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-streaming">
+            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-communication">
               <div className="flex items-center mb-4">
-                <Video className="text-2xl text-secondary mr-3" size={28} />
-                <h3 className="text-xl font-bold text-foreground">Streaming & Events hybrides</h3>
+                <Users className="text-2xl text-secondary mr-3" size={28} />
+                <h3 className="text-xl font-bold text-foreground">Communication Événementielle</h3>
               </div>
-              <p className="text-muted-foreground mb-4">Diffusion live professionnelle et événements mixtes</p>
+              <p className="text-muted-foreground mb-4">Stratégie de communication complète pour maximiser l'impact</p>
               <ul className="text-sm text-muted-foreground space-y-2">
-                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Streaming multi-plateforme</li>
-                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Interaction temps réel</li>
-                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Qualité broadcast</li>
+                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Stratégie de communication globale</li>
+                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Campagnes publicitaires (réseaux, Google Ads)</li>
+                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Pages événementielles dédiées</li>
               </ul>
             </div>
 
-            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-ticketing">
+            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-digital">
               <div className="flex items-center mb-4">
-                <Ticket className="text-2xl text-accent mr-3" size={28} />
-                <h3 className="text-xl font-bold text-foreground">Gestion billetterie</h3>
+                <Globe className="text-2xl text-accent mr-3" size={28} />
+                <h3 className="text-xl font-bold text-foreground">Solutions Digitales</h3>
               </div>
-              <p className="text-muted-foreground mb-4">Système complet de vente et de gestion des billets</p>
+              <p className="text-muted-foreground mb-4">Outils numériques pour gérer et optimiser vos événements</p>
               <ul className="text-sm text-muted-foreground space-y-2">
-                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Paiements sécurisés</li>
-                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />E-billets et QR codes</li>
-                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Gestion des accès</li>
-              </ul>
-            </div>
-
-            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-arvr">
-              <div className="flex items-center mb-4">
-                <CircuitBoard className="text-2xl text-destructive mr-3" size={28} />
-                <h3 className="text-xl font-bold text-foreground">Expériences AR/VR</h3>
-              </div>
-              <p className="text-muted-foreground mb-4">Technologies immersives pour des événements uniques</p>
-              <ul className="text-sm text-muted-foreground space-y-2">
-                <li className="flex items-center"><Check className="text-destructive mr-2" size={16} />Réalité augmentée</li>
-                <li className="flex items-center"><Check className="text-destructive mr-2" size={16} />Visites virtuelles</li>
-                <li className="flex items-center"><Check className="text-destructive mr-2" size={16} />Expériences 360°</li>
+                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Mini-sites et landing pages événements</li>
+                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Outils de gestion et suivi</li>
+                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Analytics événementiels</li>
               </ul>
             </div>
           </div>

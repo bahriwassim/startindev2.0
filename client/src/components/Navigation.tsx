@@ -9,6 +9,7 @@ export default function Navigation() {
 
   const navItems = [
     { name: "Accueil", path: "/" },
+    { name: "Groupe", path: "/groupe" },
     { name: "E-Commerce", path: "/ecommerce" },
     { name: "Entertainment", path: "/entertainment" },
   ];

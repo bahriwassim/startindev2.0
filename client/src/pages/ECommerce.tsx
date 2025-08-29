@@ -8,11 +8,11 @@ export default function ECommerce() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="fade-in">
-              <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight" data-testid="ecommerce-hero-title">
-                Votre boutique en ligne qui convertit
+              <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight text-white drop-shadow-lg" data-testid="ecommerce-hero-title">
+                Votre partenaire e-commerce pour une croissance digitale réussie
               </h1>
-              <p className="text-xl mb-8 opacity-90 leading-relaxed" data-testid="ecommerce-hero-subtitle">
-                Transformez vos visiteurs en clients avec une expérience e-commerce optimisée et performante
+              <p className="text-xl mb-8 text-white/95 drop-shadow-md leading-relaxed" data-testid="ecommerce-hero-subtitle">
+                Stratégie, contenu, technologie au service de votre boutique en ligne
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
@@ -43,33 +43,33 @@ export default function ECommerce() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4" data-testid="pillars-title">
-              Nos 3 piliers pour votre succès
+              Notre approche e-commerce complète
             </h2>
           </div>
           
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="text-center fade-in stagger-1" data-testid="pillar-design">
+            <div className="text-center fade-in stagger-1" data-testid="pillar-strategy">
               <div className="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Palette className="text-2xl text-primary" size={28} />
+                <TrendingUp className="text-2xl text-primary" size={28} />
               </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">Design sur mesure</h3>
-              <p className="text-muted-foreground">Interface unique qui reflète votre identité de marque</p>
+              <h3 className="text-xl font-bold text-foreground mb-4">Stratégie Marketing</h3>
+              <p className="text-muted-foreground">Publicité en ligne, SEO et optimisation Amazon pour booster vos ventes</p>
             </div>
             
-            <div className="text-center fade-in stagger-2" data-testid="pillar-performance">
+            <div className="text-center fade-in stagger-2" data-testid="pillar-content">
               <div className="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Zap className="text-2xl text-secondary" size={28} />
+                <Palette className="text-2xl text-secondary" size={28} />
               </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">Performance rapide</h3>
-              <p className="text-muted-foreground">Sites optimisés pour une vitesse de chargement maximale</p>
+              <h3 className="text-xl font-bold text-foreground mb-4">Création de Contenu</h3>
+              <p className="text-muted-foreground">Production photos et vidéos produits pour valoriser votre catalogue</p>
             </div>
             
-            <div className="text-center fade-in stagger-3" data-testid="pillar-conversion">
+            <div className="text-center fade-in stagger-3" data-testid="pillar-tech">
               <div className="bg-accent/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
-                <TrendingUp className="text-2xl text-accent" size={28} />
+                <Code className="text-2xl text-accent" size={28} />
               </div>
-              <h3 className="text-xl font-bold text-foreground mb-4">Conversion optimisée</h3>
-              <p className="text-muted-foreground">UX pensée pour maximiser vos ventes en ligne</p>
+              <h3 className="text-xl font-bold text-foreground mb-4">Solutions Techniques</h3>
+              <p className="text-muted-foreground">Sites e-commerce sur mesure et landing pages optimisées</p>
             </div>
           </div>
         </div>
@@ -84,56 +84,43 @@ export default function ECommerce() {
             </h2>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-8">
-            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-development">
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-marketing">
               <div className="flex items-center mb-4">
-                <Code className="text-2xl text-primary mr-3" size={28} />
-                <h3 className="text-xl font-bold text-foreground">Développement sur mesure</h3>
+                <TrendingUp className="text-2xl text-primary mr-3" size={28} />
+                <h3 className="text-xl font-bold text-foreground">Stratégie Marketing</h3>
               </div>
-              <p className="text-muted-foreground mb-4">Shopify, WooCommerce, PrestaShop - Nous maîtrisons toutes les plateformes</p>
+              <p className="text-muted-foreground mb-4">Boostez votre visibilité et vos ventes avec nos campagnes digitales</p>
               <ul className="text-sm text-muted-foreground space-y-2">
-                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Configuration complète</li>
-                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Thèmes personnalisés</li>
-                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Modules spécialisés</li>
+                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Google Ads & Facebook/Instagram Ads</li>
+                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Optimisation des ventes Amazon</li>
+                <li className="flex items-center"><Check className="text-primary mr-2" size={16} />Référencement SEO e-commerce</li>
               </ul>
             </div>
 
-            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-seo">
+            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-content">
               <div className="flex items-center mb-4">
-                <Search className="text-2xl text-secondary mr-3" size={28} />
-                <h3 className="text-xl font-bold text-foreground">SEO & Marketing digital</h3>
+                <Palette className="text-2xl text-secondary mr-3" size={28} />
+                <h3 className="text-xl font-bold text-foreground">Création de Contenu</h3>
               </div>
-              <p className="text-muted-foreground mb-4">Optimisation pour les moteurs de recherche et campagnes publicitaires</p>
+              <p className="text-muted-foreground mb-4">Mettez en valeur vos produits avec du contenu visuel professionnel</p>
               <ul className="text-sm text-muted-foreground space-y-2">
-                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />SEO technique et contenu</li>
-                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Google Ads & Facebook Ads</li>
-                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Analytics et tracking</li>
+                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Photos et vidéos produits</li>
+                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Mise en avant visuelle pages produits</li>
+                <li className="flex items-center"><Check className="text-secondary mr-2" size={16} />Contenu pour réseaux sociaux</li>
               </ul>
             </div>
 
-            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-ux">
+            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-tech">
               <div className="flex items-center mb-4">
-                <Users className="text-2xl text-accent mr-3" size={28} />
-                <h3 className="text-xl font-bold text-foreground">UX & Conversion</h3>
+                <Code className="text-2xl text-accent mr-3" size={28} />
+                <h3 className="text-xl font-bold text-foreground">Solutions Techniques</h3>
               </div>
-              <p className="text-muted-foreground mb-4">Design centré utilisateur pour maximiser vos taux de conversion</p>
+              <p className="text-muted-foreground mb-4">Sites e-commerce performants et pages de vente optimisées</p>
               <ul className="text-sm text-muted-foreground space-y-2">
-                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Audit UX complet</li>
-                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />A/B testing</li>
-                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Optimisation du tunnel</li>
-              </ul>
-            </div>
-
-            <div className="bg-card rounded-2xl p-8 shadow-lg border border-border card-hover" data-testid="solution-automation">
-              <div className="flex items-center mb-4">
-                <Mail className="text-2xl text-destructive mr-3" size={28} />
-                <h3 className="text-xl font-bold text-foreground">Automatisation marketing</h3>
-              </div>
-              <p className="text-muted-foreground mb-4">CRM, emailing et workflows automatisés pour fidéliser vos clients</p>
-              <ul className="text-sm text-muted-foreground space-y-2">
-                <li className="flex items-center"><Check className="text-destructive mr-2" size={16} />Intégration CRM</li>
-                <li className="flex items-center"><Check className="text-destructive mr-2" size={16} />Campagnes automatisées</li>
-                <li className="flex items-center"><Check className="text-destructive mr-2" size={16} />Segmentation clients</li>
+                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Sites e-commerce sur mesure</li>
+                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Landing pages de vente</li>
+                <li className="flex items-center"><Check className="text-accent mr-2" size={16} />Pages produits optimisées</li>
               </ul>
             </div>
           </div>
